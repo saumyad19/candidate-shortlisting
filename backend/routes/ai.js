@@ -79,7 +79,7 @@ Return JSON with best candidates ranking.
 
     res.status(500).json({
       success: false,
-      error: err.git response?.data?.error?.message || err.message,
+      error: err.response?.
     });
   }
 });
